@@ -40,7 +40,7 @@ FECHAS = ("inicio", "fin_envios", "fin_votacion", "cierre")
 CAMPOS = {
     "modo", "inicio", "fin_envios", "fin_votacion", "cierre", "votos_por_votante", "lugares",
     "max_fotos", "anonimo", "premios", "reglas", "privado_participantes", "emails_participantes",
-    "privado_votantes", "emails_votantes", "avisar", "estilo", "acento", "tamano",
+    "privado_votantes", "emails_votantes", "avisar", "aprobar_al_confirmar", "estilo", "acento", "tamano",
 }
 CLAVES_RETO = {"slug", "title", "content", "content_file", "concursos"}
 FASES = {

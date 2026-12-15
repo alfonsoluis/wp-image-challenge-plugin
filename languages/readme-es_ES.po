@@ -1,0 +1,390 @@
+# Translation of Plugins - Foncholuis Art Challenge Manager - Stable Readme (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - Foncholuis Art Challenge Manager - Stable Readme (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: +0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: es_ES\n"
+"Project-Id-Version: Plugins - Foncholuis Art Challenge Manager - Stable Readme (latest release)\n"
+
+#. Short description.
+#, gp-priority: high
+msgid "Run photo, drawing and design challenges with participant registration, photo submissions, email-verified voting and results."
+msgstr "Organiza retos de fotografía, dibujo y diseño con inscripción de participantes, envío de fotos, votación con email confirmado y resultados."
+
+#. Plugin name.
+#, gp-priority: high
+msgid "Foncholuis Art Challenge Manager"
+msgstr "Foncholuis Art Challenge Manager"
+
+#. Found in installation paragraph.
+msgid "Examples: <code>[concursos_banner]</code>, <code>[concursos_banner modo=\"votar\"]</code>, <code>[concursos_banner modo=\"participar\" estilo=\"editorial\"]</code>."
+msgstr "Ejemplos: <code>[concursos_banner]</code>, <code>[concursos_banner modo=\"votar\"]</code>, <code>[concursos_banner modo=\"participar\" estilo=\"editorial\"]</code>."
+
+#. Found in installation paragraph.
+msgid "Shortcode options:"
+msgstr "Opciones del shortcode:"
+
+#. Found in installation paragraph.
+msgid "The banner is a horizontal strip that invites people to take part in the open challenge, vote in the one in voting, or see past winners. Add it to any page or post in one of two ways:"
+msgstr "El banner es una franja horizontal que invita a participar en el reto abierto, a votar en el que está en votación o a ver a los ganadores anteriores. Puedes añadirlo a cualquier página o entrada de dos maneras:"
+
+#. Found in installation paragraph.
+msgid "If you cannot find the two pages, look in Pages: they are normal pages named Challenges (or Retos) and Challenge registration. If you deleted one, the plugin does not create it again: create a page with the <code>[concursos_inscripcion]</code> shortcode for the registration form."
+msgstr "Si no encuentras las dos páginas, búscalas en Páginas: son páginas normales llamadas Retos (o Challenges) e Inscripción a retos. Si borraste alguna, el plugin no la vuelve a crear: crea una página con el shortcode <code>[concursos_inscripcion]</code> para el formulario de inscripción."
+
+#. Found in installation list item.
+msgid "<code>estilo</code>: <code>reto</code> (the default) uses the style set on the challenge it shows, <code>tema</code> uses your theme colors and <code>editorial</code> uses the plugin's editorial style."
+msgstr "<code>estilo</code>: <code>reto</code> (el predeterminado) usa el estilo definido en el reto que muestra, <code>tema</code> usa los colores de tu tema y <code>editorial</code> usa el estilo editorial del plugin."
+
+#. Found in installation list item.
+msgid "<code>modo</code>: which message to show. <code>participar</code> (take part), <code>votar</code> (vote) or <code>pasados</code> (past winners) always show that one; <code>aleatorio</code>, the default, shows a random one on each visit and also works with page caching. If the chosen message has nothing to show, another available one is used."
+msgstr "<code>modo</code>: qué mensaje mostrar. <code>participar</code>, <code>votar</code> o <code>pasados</code> (ganadores anteriores) muestran siempre ese; <code>aleatorio</code>, el predeterminado, muestra uno al azar en cada visita y también funciona con caché de página. Si el mensaje elegido no tiene nada que mostrar, se usa otro disponible."
+
+#. Found in installation list item.
+msgid "Shortcode: add a Shortcode block (or your page builder's shortcode widget) and write <code>[concursos_banner]</code>."
+msgstr "Shortcode: añade un bloque Shortcode (o el widget de shortcode de tu maquetador) y escribe <code>[concursos_banner]</code>."
+
+#. Found in installation list item.
+msgid "Block editor: add the \"Challenges banner\" block. Its options are in the block sidebar."
+msgstr "Editor de bloques: añade el bloque «Banner de retos». Sus opciones están en la barra lateral del bloque."
+
+#. Found in installation list item.
+msgid "Optional: show the challenges banner on any page. See \"Showing the challenges banner on a page\" below."
+msgstr "Opcional: muestra el banner de retos en cualquier página. Consulta «Mostrar el banner de retos en una página» más abajo."
+
+#. Found in installation list item.
+msgid "Classic themes: go to Appearance &gt; Menus, tick both pages under \"Pages\" and click \"Add to Menu\"."
+msgstr "Temas clásicos: ve a Apariencia &gt; Menús, marca las dos páginas en «Páginas» y pulsa «Añadir al menú»."
+
+#. Found in installation list item.
+msgid "Block themes (such as Twenty Twenty-Five): go to Appearance &gt; Editor &gt; Navigation, open your menu, click \"+\" and add each page."
+msgstr "Temas de bloques (como Twenty Twenty-Five): ve a Apariencia &gt; Editor &gt; Navegación, abre tu menú, pulsa «+» y añade cada página."
+
+#. Found in installation list item.
+msgid "Add the two pages the plugin creates when you activate it, Challenges and Challenge registration, to your site menu:"
+msgstr "Añade al menú de tu sitio las dos páginas que el plugin crea al activarse, Retos e Inscripción a retos:"
+
+#. Found in installation list item.
+msgid "Create a challenge in Challenges &gt; Create new challenge: set its dates, how many places it has and, if you want, its prizes. Publish it when it is ready."
+msgstr "Crea un reto en Retos &gt; Crear nuevo reto: define sus fechas, cuántos puestos tiene y, si quieres, sus premios. Publícalo cuando esté listo."
+
+#. Found in installation header.
+msgid "Showing the challenges banner on a page"
+msgstr "Mostrar el banner de retos en una página"
+
+#. Found in description list item.
+msgid "Enlarged photos with their description, author and challenge, with arrows to move to the previous or next photo. While voting, you can give a place to the photo and see your voting bar without leaving the enlarged view."
+msgstr "Fotos ampliadas con su descripción, autor y reto, con flechas para pasar a la foto anterior o siguiente. Al votar, puedes dar un puesto a la foto y ver tu barra de votación sin salir de la vista ampliada."
+
+#. Screenshot description.
+msgid "The Stats screen with the activity of the challenges."
+msgstr "La pantalla Stats con la actividad de los retos."
+
+#. Screenshot description.
+msgid "The challenges banner block in the editor, with its options in the sidebar."
+msgstr "El bloque del banner de retos en el editor, con sus opciones en la barra lateral."
+
+#. Screenshot description.
+msgid "The challenges banner on a page, inviting people to take part in the open challenge."
+msgstr "El banner de retos en una página, invitando a participar en el reto abierto."
+
+#. Screenshot description.
+msgid "Voting: each voter picks a 1st, 2nd and 3rd place on the photos and confirms them from the sticky bar."
+msgstr "Votación: cada votante elige un 1.º, 2.º y 3.er puesto sobre las fotos y los confirma desde la barra fija."
+
+#. Found in faq paragraph.
+msgid "Deleting the plugin from WordPress removes its challenges, participants, submitted photos, votes and settings. Deactivating it keeps everything."
+msgstr "Al eliminar el plugin desde WordPress se borran sus retos, participantes, fotos enviadas, votos y ajustes. Si solo lo desactivas, se conserva todo."
+
+#. Found in faq paragraph.
+msgid "WordPress 7.1 or later, with block themes and classic themes."
+msgstr "WordPress 7.1 o posterior, con temas de bloques y temas clásicos."
+
+#. Found in faq paragraph.
+msgid "Up to 5 MB, or your server's limit if it is lower. Each photo is stored as a WebP copy of up to 1600 pixels and the original file is discarded, to save disk space."
+msgstr "Hasta 5 MB, o el límite de tu servidor si es menor. Cada foto se guarda como una copia WebP de hasta 1600 píxeles y se descarta el archivo original, para ahorrar espacio en disco."
+
+#. Found in faq paragraph.
+msgid "Voters confirm their email address before voting, and each person can only use the number of votes set for that challenge."
+msgstr "Los votantes confirman su email antes de votar y cada persona solo puede usar el número de votos fijado para ese reto."
+
+#. Found in faq paragraph.
+msgid "No. Once approved, each participant receives a personal link by email to submit photos. With \"Approve participants automatically when they confirm their email\" (per challenge), the link arrives right after registering and opening it approves the registration."
+msgstr "No. Una vez aprobado, cada participante recibe por email un enlace personal para enviar fotos. Con «Aprobar a los participantes automáticamente al confirmar su email» (en cada reto), el enlace llega justo tras inscribirse y, al abrirlo, la inscripción queda aprobada."
+
+#. Found in faq paragraph.
+msgid "Add the \"Challenges banner\" block, or write <code>[concursos_banner]</code> in a Shortcode block or in your page builder's shortcode widget. Use <code>modo=\"participar\"</code>, <code>modo=\"votar\"</code> or <code>modo=\"pasados\"</code> to always show one message, or leave the default <code>modo=\"aleatorio\"</code> to show a random one on each visit (it also works with page caching). Use <code>estilo=\"tema\"</code> or <code>estilo=\"editorial\"</code> to override the style of the challenge shown. If the chosen message has nothing to show, another available one is used."
+msgstr "Añade el bloque «Banner de retos», o escribe <code>[concursos_banner]</code> en un bloque Shortcode o en el widget de shortcode de tu maquetador. Usa <code>modo=\"participar\"</code>, <code>modo=\"votar\"</code> o <code>modo=\"pasados\"</code> para mostrar siempre un mensaje, o deja el predeterminado <code>modo=\"aleatorio\"</code> para mostrar uno al azar en cada visita (también funciona con caché de página). Usa <code>estilo=\"tema\"</code> o <code>estilo=\"editorial\"</code> para cambiar el estilo del reto mostrado. Si el mensaje elegido no tiene nada que mostrar, se usa otro disponible."
+
+#. Found in faq paragraph.
+msgid "Yes. Challenges are available at /wp-json/wp/v2/concurso_reto, and their settings are in the <code>concursos</code> field, which is only shown and accepted for users who can edit the challenge (for example, with an application password). Dates use the site time zone, in the format YYYY-MM-DDTHH:MM. Set <code>avisar</code> to false to publish a challenge without emailing the subscribers."
+msgstr "Sí. Los retos están disponibles en /wp-json/wp/v2/concurso_reto y sus ajustes están en el campo <code>concursos</code>, que solo se muestra y se acepta para los usuarios que pueden editar el reto (por ejemplo, con una contraseña de aplicación). Las fechas usan la zona horaria del sitio, con el formato AAAA-MM-DDTHH:MM. Pon <code>avisar</code> en false para publicar un reto sin enviar un email a los suscriptores."
+
+#. Found in faq paragraph.
+msgid "The \"Join a challenge\" buttons appear when a published page contains the <code>[concursos_inscripcion]</code> shortcode and at least one challenge is upcoming or accepting photos. The form to register as a voter needs no page: it appears on the challenge page during voting."
+msgstr "Los botones «Inscribirme en un reto» aparecen cuando una página publicada contiene el shortcode <code>[concursos_inscripcion]</code> y hay al menos un reto próximo o que acepta fotos. El formulario para registrarse como votante no necesita ninguna página: aparece en la página del reto durante la votación."
+
+#. Found in faq paragraph.
+msgid "Two normal WordPress pages. The Challenges page (/challenges/, or /retos/ on Spanish sites) lists the current, upcoming and past challenges; the plugin draws its content. The Challenge registration page contains the <code>[concursos_inscripcion]</code> shortcode, which shows the registration form: you can add text around it or move the shortcode to another page. If you delete a page, the plugin does not create it again; to restore registration, add the shortcode to any page."
+msgstr "Dos páginas normales de WordPress. La página Retos (/challenges/, o /retos/ en sitios en español) lista los retos actuales, próximos y pasados; el plugin dibuja su contenido. La página Inscripción a retos contiene el shortcode <code>[concursos_inscripcion]</code>, que muestra el formulario de inscripción: puedes añadir texto a su alrededor o mover el shortcode a otra página. Si borras una página, el plugin no la vuelve a crear; para recuperar la inscripción, añade el shortcode a cualquier página."
+
+#. Found in faq header.
+msgid "What happens to my data if I delete the plugin?"
+msgstr "¿Qué pasa con mis datos si elimino el plugin?"
+
+#. Found in faq header.
+msgid "Which WordPress versions are supported?"
+msgstr "¿Qué versiones de WordPress son compatibles?"
+
+#. Found in faq header.
+msgid "How large can the photos be?"
+msgstr "¿Qué tamaño pueden tener las fotos?"
+
+#. Found in faq header.
+msgid "How are votes protected?"
+msgstr "¿Cómo se protegen los votos?"
+
+#. Found in faq header.
+msgid "Do participants need a WordPress account?"
+msgstr "¿Necesitan los participantes una cuenta de WordPress?"
+
+#. Found in faq header.
+msgid "How do I add the challenges banner to a page?"
+msgstr "¿Cómo añado el banner de retos a una página?"
+
+#. Found in faq header.
+msgid "Can I manage challenges through the REST API?"
+msgstr "¿Puedo gestionar los retos mediante la API REST?"
+
+#. Found in faq header.
+msgid "Why don't I see the registration button?"
+msgstr "¿Por qué no veo el botón de inscripción?"
+
+#. Found in faq header.
+msgid "Which pages does the plugin create?"
+msgstr "¿Qué páginas crea el plugin?"
+
+#. Found in installation list item.
+msgid "In WordPress, go to Plugins &gt; Add New, search for \"Foncholuis Art Challenge Manager\", then install and activate it."
+msgstr "En WordPress, ve a Plugins &gt; Añadir nuevo, busca «Foncholuis Art Challenge Manager», instálalo y actívalo."
+
+#. Found in description paragraph.
+msgid "The plugin stores the names, email addresses, social network names and photos that people submit, in your own WordPress site. It does not send this data to any external service. Emails are sent through your site's normal mail system. Deleting the plugin from WordPress removes all of this data."
+msgstr "El plugin guarda los nombres, direcciones de email, nombres de redes sociales y fotos que envía la gente en tu propio sitio WordPress. No envía estos datos a ningún servicio externo. Los emails se envían a través del sistema de correo habitual de tu sitio. Al eliminar el plugin desde WordPress se borran todos estos datos."
+
+#. Found in description paragraph.
+msgid "Create a challenge, open registration, approve participants, collect their photos, let people vote and publish the results."
+msgstr "Crea un reto, abre la inscripción, aprueba a los participantes, recoge sus fotos, deja que la gente vote y publica los resultados."
+
+#. Found in description paragraph.
+msgid "Foncholuis Art Challenge Manager lets associations, schools and clubs run art challenges on their own WordPress site, with no external service."
+msgstr "Foncholuis Art Challenge Manager permite a asociaciones, escuelas y clubes organizar retos de arte en su propio sitio WordPress, sin ningún servicio externo."
+
+#. Found in description list item.
+msgid "Ready for translation through translate.wordpress.org."
+msgstr "Preparado para traducirse a través de translate.wordpress.org."
+
+#. Found in description list item.
+msgid "The public pages use their own isolated design system, so your theme's styles do not break them."
+msgstr "Las páginas públicas usan su propio sistema de diseño aislado, así que los estilos de tu tema no las rompen."
+
+#. Found in description list item.
+msgid "Each challenge can use your theme colors or an editorial style, one of 6 accent colors and 3 text sizes. Typography always comes from your theme."
+msgstr "Cada reto puede usar los colores de tu tema o un estilo editorial, uno de 6 colores de acento y 3 tamaños de texto. La tipografía siempre viene de tu tema."
+
+#. Found in description list item.
+msgid "Participant profiles with their photos and places, which you can turn off in the plugin settings."
+msgstr "Perfiles de participantes con sus fotos y puestos, que puedes desactivar en los ajustes del plugin."
+
+#. Found in description list item.
+msgid "Results with prizes and ties shown with equal prominence, a vote summary and an annual general ranking."
+msgstr "Resultados con premios y empates mostrados con la misma importancia, un resumen de votos y una clasificación general anual."
+
+#. Found in description list item.
+msgid "A horizontal challenges banner for any page, as a block or with the <code>[concursos_banner]</code> shortcode: it invites people to take part in the open challenge, vote in the one in voting, or see past winners, either fixed or a random one on each visit."
+msgstr "Un banner horizontal de retos para cualquier página, como bloque o con el shortcode <code>[concursos_banner]</code>: invita a participar en el reto abierto, a votar en el que está en votación o a ver a los ganadores anteriores, con un mensaje fijo o uno al azar en cada visita."
+
+#. Found in description list item.
+msgid "A challenges page with the current challenge featured and past ones listed."
+msgstr "Una página de retos con el reto actual destacado y los pasados listados."
+
+#. Found in description list item.
+msgid "Optional email notifications about new challenges, with one-click unsubscribe. Private challenges only notify the people on their lists, and any challenge can be published without a notice."
+msgstr "Avisos opcionales por email de nuevos retos, con baja en un clic. Los retos privados solo avisan a las personas de sus listas y cualquier reto puede publicarse sin aviso."
+
+#. Found in description list item.
+msgid "Optional anonymous voting: photo titles and authors stay hidden until voting ends."
+msgstr "Votación anónima opcional: los títulos y autores de las fotos permanecen ocultos hasta que termina la votación."
+
+#. Found in description list item.
+msgid "Participants can also vote with the same email address, but never for their own photos."
+msgstr "Los participantes también pueden votar con la misma dirección de email, pero nunca por sus propias fotos."
+
+#. Found in description list item.
+msgid "Email-verified voting, with 1 to 3 votes per challenge. With several votes, each voter builds a podium: they pick a 1st, 2nd and 3rd on the photos, worth 3, 2 and 1 points, and confirm them at once from a sticky bar. They can change them until voting ends."
+msgstr "Votación con email confirmado, de 1 a 3 votos por reto. Con varios votos, cada votante arma su podio: elige un 1.º, 2.º y 3.º sobre las fotos, que valen 3, 2 y 1 puntos, y los confirma de una vez desde una barra fija. Puede cambiarlos hasta que termine la votación."
+
+#. Found in description list item.
+msgid "A personal link by email to submit photos: no passwords and no WordPress account."
+msgstr "Un enlace personal por email para enviar fotos: sin contraseñas y sin cuenta de WordPress."
+
+#. Found in description list item.
+msgid "Public registration form with profile photo and social networks."
+msgstr "Formulario público de inscripción con foto de perfil y redes sociales."
+
+#. Found in description list item.
+msgid "Published, draft and archived challenges. Only published ones appear on your site."
+msgstr "Retos publicados, en borrador y archivados. Solo los publicados aparecen en tu sitio."
+
+#. Found in description list item.
+msgid "Duplicate a challenge to start a new edition, with or without its participants."
+msgstr "Duplica un reto para empezar una nueva edición, con o sin sus participantes."
+
+#. Found in description list item.
+msgid "A Stats screen with the activity of the last 7 or 30 days or the year, upcoming stage changes and a summary of each challenge, with CSV export that never includes email addresses."
+msgstr "Una pantalla Stats con la actividad de los últimos 7 o 30 días o del año, los próximos cambios de fase y un resumen de cada reto, con exportación a CSV que nunca incluye direcciones de email."
+
+#. Found in description list item.
+msgid "A dashboard with the status of every challenge, bulk approval of participants, a table or grid of submitted photos, and a list of voters with filters."
+msgstr "Un panel con el estado de cada reto, aprobación de participantes en bloque, una tabla o rejilla de las fotos enviadas y una lista de votantes con filtros."
+
+#. Found in description list item.
+msgid "One winner or three places, with an optional prize for each."
+msgstr "Un ganador o tres puestos, con un premio opcional para cada uno."
+
+#. Found in description list item.
+msgid "Private challenges: restrict participants and, optionally, voters to a list of email addresses."
+msgstr "Retos privados: limita los participantes y, si quieres, los votantes a una lista de direcciones de email."
+
+#. Found in description list item.
+msgid "Open challenges (photos appear as they are submitted) or closed ones (photos appear when submissions end)."
+msgstr "Retos abiertos (las fotos aparecen según se envían) o cerrados (las fotos aparecen cuando terminan los envíos)."
+
+#. Found in description list item.
+msgid "A schedule for each challenge: submissions, voting and publication of results. The current phase is worked out from the dates."
+msgstr "Un calendario para cada reto: envíos, votación y publicación de resultados. La fase actual se calcula a partir de las fechas."
+
+#. Found in description header.
+msgid "Privacy"
+msgstr "Privacidad"
+
+#. Found in description header.
+msgid "On your site"
+msgstr "En tu sitio"
+
+#. Found in description header.
+msgid "For participants and voters"
+msgstr "Para participantes y votantes"
+
+#. Found in description header.
+msgid "For organizers"
+msgstr "Para organizadores"
+
+#. Screenshot description.
+msgid "Challenge settings: participation, prizes and design."
+msgstr "Ajustes del reto: participación, premios y diseño."
+
+#. Screenshot description.
+msgid "The challenges dashboard."
+msgstr "El panel de retos."
+
+#. Screenshot description.
+msgid "A participant profile."
+msgstr "El perfil de un participante."
+
+#. Screenshot description.
+msgid "Results with prizes and ties."
+msgstr "Resultados con premios y empates."
+
+#. Screenshot description.
+msgid "A challenge open for voting."
+msgstr "Un reto abierto a la votación."
+
+#. Screenshot description.
+msgid "The challenges page, with the current challenge featured."
+msgstr "La página de retos, con el reto actual destacado."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Change: with anonymous voting, the photo description is also hidden in the enlarged view."
+msgstr "Cambio: con votación anónima, la descripción de la foto también se oculta en la vista ampliada."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: in the enlarged photo you can give it 1st, 2nd or 3rd place and see your voting bar at the bottom, and arrows (or the left and right keys) go to the previous or next photo."
+msgstr "Novedad: en la foto ampliada puedes darle el 1.º, 2.º o 3.er puesto y ver tu barra de votación abajo, y unas flechas (o las teclas izquierda y derecha) pasan a la foto anterior o siguiente."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the voting bar with your chosen places now stays at the bottom of the screen while you scroll, also in themes that clip the page content."
+msgstr "Corrección: la barra de votación con tus puestos elegidos ahora se queda abajo en la pantalla mientras haces scroll, también en temas que recortan el contenido de la página."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Change: in the enlarged photo while voting, the places float over the photo, the challenge name is no longer shown and the photo gets the freed space."
+msgstr "Cambio: en la foto ampliada durante la votación, los puestos flotan sobre la foto, ya no se muestra el nombre del reto y la foto aprovecha el espacio liberado."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: while voting, clicking a thumbnail in the voting bar scrolls to that photo in the grid (in the enlarged view it jumps to that photo)."
+msgstr "Novedad: al votar, pulsar una miniatura de la barra de votación te lleva a esa foto en la rejilla (en la vista ampliada, salta a esa foto)."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "First public release."
+msgstr "Primera versión pública."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: on each challenge page, the past challenges banner appears below the dates box, and both stay in view while scrolling on wide screens."
+msgstr "Novedad: en cada página de reto, el banner de retos pasados aparece bajo el cuadro de fechas, y ambos se mantienen a la vista al hacer scroll en pantallas anchas."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: challenges banner, as a block and with the <code>[concursos_banner]</code> shortcode, with three messages (take part, vote, past winners) that can be fixed or shown at random."
+msgstr "Novedad: banner de retos, como bloque y con el shortcode <code>[concursos_banner]</code>, con tres mensajes (participar, votar, ganadores anteriores) que pueden ser fijos o mostrarse al azar."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: publishing a challenge that has already finished no longer emails the upload link to its participants."
+msgstr "Corrección: publicar un reto que ya ha terminado ya no envía por email el enlace de subida a sus participantes."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: \"Imported points\" box on each submitted photo, for challenges held before the plugin: the points are added to the votes to decide the ranking."
+msgstr "Novedad: cuadro «Puntos importados» en cada foto enviada, para retos celebrados antes del plugin: los puntos se suman a los votos para decidir la clasificación."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Change: submitted photos are stored at up to 1600 pixels (was 2048) and WebP quality 75 (was 82), for lighter pages and less disk space."
+msgstr "Cambio: las fotos enviadas se guardan con hasta 1600 píxeles (antes 2048) y calidad WebP 75 (antes 82), para páginas más ligeras y menos espacio en disco."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: per-challenge option to approve participants automatically when they confirm their email with the link they receive after registering. Also available in the REST API as <code>aprobar_al_confirmar</code>."
+msgstr "Novedad: opción por reto para aprobar a los participantes automáticamente cuando confirman su email con el enlace que reciben tras inscribirse. También disponible en la API REST como <code>aprobar_al_confirmar</code>."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: approving by hand a pending registration in a challenge with automatic approval now emails the participant their personal link."
+msgstr "Corrección: aprobar a mano una inscripción pendiente en un reto con aprobación automática ahora envía por email al participante su enlace personal."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: \"Resend link\" in the participant list, for one participant or in bulk. It emails a new personal link and the previous one stops working."
+msgstr "Novedad: «Reenviar enlace» en la lista de participantes, para uno o en bloque. Envía por email un enlace personal nuevo y el anterior deja de funcionar."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: \"Copy link\" in the participant list. It creates a new personal link and shows it once in the admin, ready to copy and send another way (for example, when the email does not arrive). The previous link stops working."
+msgstr "Novedad: «Copiar enlace» en la lista de participantes. Crea un enlace personal nuevo y lo muestra una vez en el administrador, listo para copiar y enviar por otra vía (por ejemplo, cuando el email no llega). El enlace anterior deja de funcionar."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Change: ranking tables (challenge and general) only list photos and people with points. The rest appear below the table under \"Also took part\", without a 0 next to them."
+msgstr "Cambio: las tablas de clasificación (del reto y general) solo listan fotos y personas con puntos. El resto aparece bajo la tabla en «También participaron», sin un 0 al lado."

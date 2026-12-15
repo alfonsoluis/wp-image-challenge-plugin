@@ -1,0 +1,28 @@
+{
+  "slug": "autorretrato",
+  "title": "Autorretrato",
+  "concursos": {
+    "modo": "cerrado",
+    "inicio": "2026-12-15T00:00",
+    "fin_envios": "2026-12-28T00:00",
+    "fin_votacion": "2027-01-01T00:00",
+    "cierre": "2027-01-01T10:00",
+    "votos_por_votante": 3,
+    "lugares": 3,
+    "max_fotos": 2,
+    "anonimo": true,
+    "premios": [
+      "",
+      "",
+      ""
+    ],
+    "privado_participantes": true,
+    "privado_votantes": true,
+    "avisar": true,
+    "aprobar_al_confirmar": true,
+    "estilo": "tema",
+    "tamano": "normal",
+    "reglas": "Solo fotos tomadas durante el reto, entre el 15 y el 27 de diciembre de 2026. La organización puede pedir el archivo original o los datos EXIF para comprobar la fecha.\nEs un autorretrato: la persona que firma la foto es la que aparece en ella. Vale el temporizador, el disparador remoto, una app o un espejo; no vale que otra persona haga la foto.\nEl autorretrato no tiene por qué mostrar la cara: una mano, una sombra, un reflejo o una silueta también valen, siempre que quien mira entienda que es el autor.\nSin inteligencia artificial: no se permiten imágenes generadas ni modificadas con IA generativa (relleno generativo, sustitución de fondos, añadir o quitar elementos, rostros o cuerpos retocados con IA). Sí se permiten las herramientas de revelado habituales, como la reducción de ruido.\nEdición moderada: ajustes de exposición, contraste, color, recorte y enfoque. No se permite añadir ni quitar elementos de la escena, salvo motas de polvo del sensor. La doble exposición hecha en cámara sí se admite; los montajes con varias fotos, no.\nColor o blanco y negro, como prefieras.\nCada foto debe ser obra propia del participante, que garantiza tener sus derechos y el permiso de las personas que aparezcan además de él o ella.\nSin firmas, marcas de agua, bordes ni textos sobre la imagen.\nHasta 2 fotos por participante, en JPG, PNG o WebP. No hace falta que sean una serie: pueden ser dos ideas distintas. Se pueden cambiar o retirar hasta el cierre de envíos.\nLas fotos no pueden haber ganado ni participado en otro concurso.\nLas fotos siguen siendo de su autor. Al participar se autoriza a la asociación a mostrarlas en su web y redes, siempre con el nombre del autor y sin fines comerciales.\nLa organización podrá retirar las fotos que no cumplan estas reglas, incluso después de publicados los resultados."
+  },
+  "content_file": "autorretrato.html"
+}
